@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  /* Colors from design system */
+  --color-background: #F5F5F5;
+  --color-foreground: #333333;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #333333;
+  --color-primary: #0F5FFE;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #333333;
+  --color-secondary-foreground: #FFFFFF;
+  --color-muted: #F2F3F0;
+  --color-muted-foreground: #5B5F66;
+  --color-accent: #F2F3F0;
+  --color-border: #E1E2E5;
+  --color-input: #9DA4B3;
+}
+
+@layer base {
+  html, body {
+    height: 100%;
+  }
+
+  .font-primary {
+    font-family: "Roboto", sans-serif;
+  }
+
+  .font-secondary {
+    font-family: "Roboto Mono", monospace;
+  }
+}
